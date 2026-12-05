@@ -15,3 +15,8 @@ Una línea por pieza programada: fecha y franja | canal | formato | tema o n.º 
 2026-12-06 14:00 | FB | truco | Multas de Seguridad Ciudadana (LO 4/2015 art. 39) | 2026-12/truco-multas-seguridad-ciudadana-1350.jpg
 2026-12-06 20:30 | FB | pregunta examen | n.º 73, Dirección Adjunta Operativa (NO depende) | 2026-12/pregunta-73-direccion-adjunta-operativa-1350.jpg
 2026-12-04 | todos | nota | Colas tras rellenar: IG 9, TikTok 9, FB 9. No hubo formato "plataforma por dentro": no hay capturas en el repositorio. Facebook estaba vacío.
+2026-12-06 09:30 | TikTok | truco | Protección Civil: antes, durante y después (RD 207/2024 art. 8 ter) | 2026-12/truco-proteccion-civil-antes-durante-despues-1920.jpg
+2026-12-07 09:30 | IG, TikTok, FB | truco | Contrabando 150.000 / 50.000 / 15.000 (LO 12/1995 art. 2) | 2026-12/truco-contrabando-150-50-15-1350.jpg (TikTok: -1920)
+2026-12-07 14:00 | IG, TikTok, FB | pregunta examen | n.º 58, tipo de visado que NO existe | 2026-12/pregunta-58-visado-no-existe-1350.jpg (TikTok: -1920)
+2026-12-07 20:30 | IG, TikTok, FB | curiosidad | Groenlandia fuera del territorio aduanero de la UE (también n.º 99 del examen, marcada como usada) | 2026-12/curiosidad-groenlandia-aduana-ue-1350.jpg (TikTok: -1920)
+2026-12-05 | todos | nota | Colas tras rellenar: IG 9, TikTok 9, FB 9. Hueco extra de TikTok el 06/12 09:30 cubierto. Sin formato "plataforma por dentro": no hay capturas en el repositorio. Las URLs se programaron con el SHA del commit porque la URL con "main" daba 404 por caché de GitHub. AVISO: en la cola de IG y TikTok siguen piezas de Black Friday con precios y "Página no oficial" (06/12 14:00 y 20:30), anteriores a este agente; no las he tocado.
