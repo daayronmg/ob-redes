@@ -21,3 +21,10 @@ Una línea por pieza programada: fecha y franja | canal | formato | tema o n.º 
 2026-12-07 20:30 | IG, TikTok, FB | curiosidad | Groenlandia fuera del territorio aduanero de la UE (también n.º 99 del examen, marcada como usada) | 2026-12/curiosidad-groenlandia-aduana-ue-1350.jpg (TikTok: -1920)
 2026-12-05 | todos | nota | Colas tras rellenar: IG 9, TikTok 9, FB 9. Hueco extra de TikTok el 06/12 09:30 cubierto. Sin formato "plataforma por dentro": no hay capturas en el repositorio. Las URLs se programaron con el SHA del commit porque la URL con "main" daba 404 por caché de GitHub. AVISO: en la cola de IG y TikTok siguen piezas de Black Friday con precios y "Página no oficial" (06/12 14:00 y 20:30), anteriores a este agente; no las he tocado.
 2026-12-06 | todos | nota | No se programa nada: no se pudo comprobar con curl que las 3 URLs de vídeo de entrevista den 200 (el proxy de salida bloquea operacionbenemerita.es con 403). Pendiente: permitir el host en la red del entorno o confirmar que los vídeos están publicados. Lista sin tocar (0 de 3 programados).
+
+## Consejo del analista 2026-12-07
+Altas 8 (igual que la semana anterior), pagos 0. Lo mejor: vídeo de entrevista en TikTok (5.091 visualizaciones, 7× el resto); «¿Apto o no apto?» en IG (20–21 me gusta).
+1. Repite el vídeo de entrevista con pregunta abierta: 3 esta semana (lun, mié, vie), TikTok a las 17:30, cada uno con su pregunta.
+2. Mantén «¿Apto o no apto?» en IG a las 13:00 y pon en cada pieza un enlace con código de origen propio (`?o=...`) para poder medir altas por pieza.
+3. Preguntas reales del examen «INCORRECTA» por la mañana (08:30–09:30), con pregunta final tipo «¿cuál marcaste tú?».
+Dejar de hacer: piezas con precios o Black Friday (77 visualizaciones, 0 pagos); carruseles de «El Programa»/plataforma/token; curiosidades sueltas sin gancho de examen.
