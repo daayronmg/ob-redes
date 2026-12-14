@@ -28,3 +28,13 @@ Una línea por pieza programada: fecha y franja | canal | formato | tema o n.º 
 2026-12-12 | todos | nota | No se programa nada: no se pudo comprobar con curl que las 3 URLs de vídeo de entrevista den 200 (el proxy de salida bloquea operacionbenemerita.es con 403, igual que el 06/12, 08/12, 09/12, 10/12 y 11/12). Pendiente: permitir el host en la red del entorno. Lista sin tocar (0 de 3 programados); las fechas del 09/12, 10/12 y 11/12 ya han pasado.
 2026-12-13 | todos | nota | No se programa nada: no se pudo comprobar con curl que las 3 URLs de vídeo de entrevista den 200 (el proxy de salida bloquea operacionbenemerita.es con 403, igual que desde el 06/12). Pendiente: permitir el host en la red del entorno. Lista sin tocar (0 de 3 programados); las fechas del 09/12, 10/12 y 11/12 ya han pasado.
 2026-12-14 | todos | nota | No se programa nada: no se pudo comprobar con curl que las 3 URLs de vídeo de entrevista den 200 (el proxy de salida bloquea operacionbenemerita.es con 403, igual que desde el 06/12). Pendiente: permitir el host en la red del entorno. Lista sin tocar (0 de 3 programados); las fechas del 09/12, 10/12 y 11/12 ya han pasado.
+
+
+## Consejo del analista 2026-12-14
+
+Basado en la semana 07–13/12 (10 altas, 0 pagos; 13 de 18 altas de 2 semanas sin procedencia). Datos de Buffer incompletos (20 piezas por canal).
+1. **Repetir ÚLTIMA HORA (datos de Foco) a las 21:00 en TikTok e IG, 4–5 por semana**, con gancho «ha caído en todos los exámenes»: media ≈ 590 vistas en TikTok, el doble que ¿APTO O NO APTO? (≈ 285, cayendo cada día).
+2. **Seguir la serie de entrevista a las 17:30 en TikTok** (parte 2: 1.059 vistas, la mejor) y programar las 3 de entrevista pendientes en cuanto Dayron confirme las URLs. Añadir «Fallas una pregunta» (650 vistas, 34 me gusta) como formato fijo.
+3. **Cada pieza con su código de origen** en la dirección que se enseñe (`/tribunal`, `/examen`, `/trucos`, `/simulacro`…) y cierre «¿cómo nos conociste?», para poder atribuir altas.
+
+Dejar de hacer: piezas de Black Friday/precios (271–296 vistas); ¿APTO O NO APTO? diario (bajar a 2/semana); hueco de las 09:30 con truco/curiosidad suelta e historias de IG vacías.
