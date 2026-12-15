@@ -40,3 +40,4 @@ Basado en la semana 07–13/12 (10 altas, 0 pagos; 13 de 18 altas de 2 semanas s
 
 Dejar de hacer: piezas de Black Friday/precios (271–296 vistas); ¿APTO O NO APTO? diario (bajar a 2/semana); hueco de las 09:30 con truco/curiosidad suelta e historias de IG vacías.
 2026-12-16 17:30 | IG (Reel), TikTok, FB (Reel) | vídeo entrevista | dilema «¿Y si es su madre?» con voz ElevenLabs (programado a mano en sesión) | operacionbenemerita.es/redes/2026-12/videos/entrevista-y-si-es-su-madre.mp4
+2026-12-15 17:30 | IG (Reel), TikTok, FB (Reel) | vídeo entrevista | dilema «¿Y si está mintiendo?» (mujer de parto) con voz ElevenLabs | operacionbenemerita.es/redes/2026-12/videos/entrevista-mujer-de-parto.mp4
