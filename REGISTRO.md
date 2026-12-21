@@ -57,3 +57,4 @@ Basado en la semana 14–20/12 (8 altas, 0 pagos; 7 de 8 sin procedencia). Datos
 3. **Cada pieza con su código de origen** (`/tribunal`, `/madre`, `/foco`, `/examen`…) en pantalla y bio, y cierre «¿cómo nos conociste?».
 
 Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O NO APTO? diario (máx. 2 por semana); hueco de 09:30 con truco/curiosidad suelta.
+2026-12-21 | todos | nota | Segundo intento: Buffer no tiene ninguna conexión en Zapier (hay que reconectar Buffer: https://mcp.zapier.com/api/v1/connect-auth/BufferCLIAPI?accountId=29735176). Activé las acciones de Buffer en Zapier pero sin conexión no se puede leer la cola ni programar. Lista sin tocar (0 de 3); las fechas del 09/12, 10/12 y 11/12 ya han pasado.
