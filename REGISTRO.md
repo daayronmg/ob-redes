@@ -48,3 +48,12 @@ Dejar de hacer: piezas de Black Friday/precios (271–296 vistas); ¿APTO O NO A
 2026-12-19 | todos | nota | No se programa nada: el conector Zapier (Buffer) sigue rechazando el acceso (hay que volver a iniciar sesión) y el proxy bloquea operacionbenemerita.es (403), así que no se pueden comprobar las URLs con curl. Lista sin tocar (0 de 3 programados); las fechas del 09/12, 10/12 y 11/12 ya han pasado.
 2026-12-20 | todos | nota | No se programa nada: el conector Zapier (Buffer) sigue rechazando el acceso (hay que volver a iniciar sesión) y el proxy bloquea operacionbenemerita.es (403), así que no se pueden comprobar las URLs con curl. Lista sin tocar (0 de 3 programados); las fechas del 09/12, 10/12 y 11/12 ya han pasado.
 2026-12-21 | todos | nota | No se programa nada: el conector Zapier (Buffer) sigue rechazando el acceso (hay que volver a iniciar sesión) y el proxy bloquea operacionbenemerita.es, así que no se pueden comprobar las URLs con curl. Lista sin tocar (0 de 3 programados); las fechas del 09/12, 10/12 y 11/12 ya han pasado.
+
+## Consejo del analista 2026-12-21
+
+Basado en la semana 14–20/12 (8 altas, 0 pagos; 7 de 8 sin procedencia). Datos de Buffer no disponibles (Zapier rechaza el acceso), así que las decisiones se apoyan en el consejo anterior.
+1. **Entrevista «¿Y si…?» a las 17:30 en TikTok, IG y FB, 3 por semana** (la serie de mejor rendimiento).
+2. **ÚLTIMA HORA (datos de Foco) a las 21:00, 4 por semana**, gancho «ha caído en todos los exámenes».
+3. **Cada pieza con su código de origen** (`/tribunal`, `/madre`, `/foco`, `/examen`…) en pantalla y bio, y cierre «¿cómo nos conociste?».
+
+Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O NO APTO? diario (máx. 2 por semana); hueco de 09:30 con truco/curiosidad suelta.
