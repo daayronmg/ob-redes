@@ -1,5 +1,5 @@
 {
- "nota": "Una al día en Instagram a las 13:00. La tarea de la nube marca «programada». Se rellena con operacion-benemerita/marketing/diarias/diarias.py",
+ "nota": "Una al día en Instagram, Facebook y TikTok a las 13:00. La tarea de la nube marca «programada». Se rellena con operacion-benemerita/marketing/diarias/diarias.py",
  "piezas": [
   {
    "id": "2026-048",
@@ -10,7 +10,9 @@
    "comentario": "Respuesta: la a) La Cuarta, es la de lo Social. Primera, Civil. Segunda, Penal. Tercera, Contencioso-administrativo. Cuarta, Social. Quinta, Militar. (LOPJ, art. 55)",
    "url": "https://raw.githubusercontent.com/daayronmg/ob-redes/97974e9dad40f37981e73c7408f7414005341009/diarias/2026-048.jpg",
    "programada": "2026-12-23T13:00:00+01:00",
-   "buffer": "6b2aa2131e02cd772d0dd802"
+   "buffer": "6b2aa2131e02cd772d0dd802",
+   "buffer_tiktok": "6b2acfa80a79772e3d042a34",
+   "buffer_fb": "6b2acfac649a2d06620b97eb"
   },
   {
    "id": "2025-073",

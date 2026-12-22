@@ -65,3 +65,9 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-24 17:30 | TikTok, FB (Reel) | vídeo entrevista 3 | «En su Instagram sale con una copa…» (programado; fecha original 11/12 pasada) | operacionbenemerita.es/redes/2026-12/videos/entrevista-picante.mp4
 2026-12-21 | todos | nota | Lista de vídeos terminada: hacen falta vídeos nuevos
 2026-12-23 13:00 | IG | imagen diaria | 6b2aa2131e02cd772d0dd802 | 13:00 (2026-048, programada el 22/12)
+2026-12-22 | todos | nota | Dayron: «tú publica en todo siempre». Cada pieza va a Instagram, Facebook y TikTok
+2026-12-22 | TikTok (publicado 18:44), FB (23/12 10:30) | cartel «Las 12 uvas» | 6b2ab68340513e34610a5f34, 6b2acf9ecde5bfce280e5bd9 | en IG lo subió Dayron
+2026-12-23 13:00 | FB, TikTok | imagen diaria 2026-048 | 6b2acfac649a2d06620b97eb, 6b2acfa80a79772e3d042a34 | 13:00
+2026-12-23 17:30 | IG (Reel) | entrevista «¿Por qué tú?» v2 | 6b2acf73716caec5880b8c34
+2026-12-23 17:30 | TikTok, FB | entrevista «mentir» v2, sin el cierre de la plataforma (la vieja, a borradores) | 6b2acf8879a25ff2730bb9f4, 6b2acf935fe589c4c105d5c8 | en IG el 26/12 17:30: 6b2acf7c5fe589c4c105d5c7
+2026-12-24 17:30 | TikTok, FB | entrevista «picante» v2, sin el cierre (la vieja, a borradores) | 6b2acf8c59a417dd200b0039, 6b2acf99bd9587fa9e0fad83 | en IG el 27/12 17:30: 6b2acf82c762debfef074165
