@@ -36,5 +36,30 @@
     "Guterres noveno Secretario General (campana-programa)",
     "Mark Rutte, Secretario General de la OTAN (campana-programa)",
     "Escala 1:25.000 (varios carruseles)"
+  ],
+  "examen2021": [
+    6,
+    57,
+    61,
+    65,
+    80,
+    95,
+    96
+  ],
+  "examen2025": [
+    1,
+    19,
+    22,
+    27,
+    33,
+    34,
+    42,
+    43,
+    56,
+    73,
+    82,
+    86,
+    95,
+    100
   ]
 }
