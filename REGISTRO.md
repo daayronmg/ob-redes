@@ -64,3 +64,4 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-23 17:30 | TikTok, FB (Reel) | vídeo entrevista 2 | «¿Y si mientes en la entrevista?» (programado; fecha original 10/12 pasada) | operacionbenemerita.es/redes/2026-12/videos/entrevista-mentir.mp4
 2026-12-24 17:30 | TikTok, FB (Reel) | vídeo entrevista 3 | «En su Instagram sale con una copa…» (programado; fecha original 11/12 pasada) | operacionbenemerita.es/redes/2026-12/videos/entrevista-picante.mp4
 2026-12-21 | todos | nota | Lista de vídeos terminada: hacen falta vídeos nuevos
+2026-12-23 13:00 | IG | imagen diaria | 6b2aa2131e02cd772d0dd802 | 13:00 (2026-048, programada el 22/12)
