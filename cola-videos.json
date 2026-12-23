@@ -1,0 +1,4 @@
+{
+ "_": "Vídeos que Dayron ya ha aprobado y falta programar. Los pone dirección; el publicador diario los programa en las tres redes. Campos: id, fecha (AAAA-MM-DD), hora (HH:MM, España), url (mp4), texto, texto_facebook (opcional), aprobado (cuándo lo dijo Dayron). El publicador añade: programada y los ids.",
+ "piezas": []
+}
