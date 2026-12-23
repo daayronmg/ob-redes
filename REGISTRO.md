@@ -71,3 +71,5 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-23 17:30 | IG (Reel) | entrevista «¿Por qué tú?» v2 | 6b2acf73716caec5880b8c34
 2026-12-23 17:30 | TikTok, FB | entrevista «mentir» v2, sin el cierre de la plataforma (la vieja, a borradores) | 6b2acf8879a25ff2730bb9f4, 6b2acf935fe589c4c105d5c8 | en IG el 26/12 17:30: 6b2acf7c5fe589c4c105d5c7
 2026-12-24 17:30 | TikTok, FB | entrevista «picante» v2, sin el cierre (la vieja, a borradores) | 6b2acf8c59a417dd200b0039, 6b2acf99bd9587fa9e0fad83 | en IG el 27/12 17:30: 6b2acf82c762debfef074165
+2026-12-24 13:00 | IG, FB, TikTok | imagen diaria 2025-073 | 6b2b872d26771cf9490d3e68, 6b2b87313cd13c1cac0f376b, 6b2b8736ac3832b0da01f6f7 | 13:00 (programada el 23/12)
+2026-12-23 | todos | aviso | Sin vídeos aprobados en cola
