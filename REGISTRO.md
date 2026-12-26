@@ -75,3 +75,4 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-23 | todos | aviso | Sin vídeos aprobados en cola
 2026-12-25 13:00 | IG, FB, TikTok | imagen diaria 2021-006 | 6b2cd963c3c3e6a3170cfc24, 6b2cd967ca08fa82bd084cb6, 6b2cd96c68bbfe34ae0b87c9 | 13:00 (programada el 24/12)
 2026-12-26 13:00 | IG, FB, TikTok | imagen diaria 2026-089 | 6b2e2ae6c305eaed3c018ab8, 6b2e2aeabc3b315f03012ca6, 6b2e2aee173070a2b20018e6 | 13:00 (programada el 25/12)
+2026-12-27 13:00 | IG, FB, TikTok | imagen diaria 2025-042 | 6b2f7c53cf6ace885c0d2256, 6b2f7c586ef0258e65083af2, 6b2f7c5d44b17070090a2742 | 13:00 (programada el 26/12)
