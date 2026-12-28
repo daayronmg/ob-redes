@@ -80,3 +80,6 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2027-01-01 11:00 | IG (Reel), FB (Reel), TikTok | vídeo «El uno de enero» | 6b317619786ac7fdfb097da2, 6b31762000487400fb008b9b, 6b317626f987cff0e70e7402 | aprobado por Dayron el 27/12
 2026-12-29 13:00 | IG, FB, TikTok | imagen diaria 2026-001 | 6b321f6713deb75e2a051b58, 6b321f6a9806b53661019e45, 6b321f6e2264d4600e0dd0c7 | 13:00 (programada el 28/12)
 2026-12-28 | todos | aviso | Sin vídeos aprobados en cola
+2026-12-28 20:00 | IG (Reel), FB (Reel), TikTok | entrevista «El compañero» (voz nueva) | 6b32aec9feceeddccd035674, 6b32aed0bb570b1d1e04b9ee, 6b32aed69c6a6232730ccce5 | aprobado por Dayron el 28/12
+2026-12-29 17:30 | IG (Reel), FB (Reel), TikTok | entrevista «El ex» | 6b32aee0db2a8b955e0183a5, 6b32aee73259e8d4fe083b82, 6b32aeedcf0d8296d404cdc5 | aprobado por Dayron el 28/12
+2026-12-30 17:30 | IG (Reel), FB (Reel), TikTok | entrevista «El bocadillo» | 6b32aef41bd9bfff860a0a58, 6b32aefa47152e85040ac5e7, 6b32af004cda58b83005c2bb | aprobado por Dayron el 28/12
