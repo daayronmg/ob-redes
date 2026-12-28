@@ -78,3 +78,13 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-27 13:00 | IG, FB, TikTok | imagen diaria 2025-042 | 6b2f7c53cf6ace885c0d2256, 6b2f7c586ef0258e65083af2, 6b2f7c5d44b17070090a2742 | 13:00 (programada el 26/12)
 2026-12-28 13:00 | IG, FB, TikTok | imagen diaria 2021-057 | 6b30cdd1e21fd9c74b05fc85, 6b30cdd547a2b815b20055e5, 6b30cdd907340022c90d42d3 | 13:00 (programada el 27/12)
 2027-01-01 11:00 | IG (Reel), FB (Reel), TikTok | vídeo «El uno de enero» | 6b317619786ac7fdfb097da2, 6b31762000487400fb008b9b, 6b317626f987cff0e70e7402 | aprobado por Dayron el 27/12
+
+
+## Consejo del analista 2026-12-28
+
+Basado en la semana 21–27/12 (1 alta, 0 pagos nuevos, 7 de pago; 17.000 visualizaciones en TikTok para 77 visitas a la portada).
+1. **Dilema de entrevista a las 17:30, uno al día del 28 al 31/12, con prioridad en Instagram** (116 y 67 me gusta, el máximo de la semana; 1.488 visualizaciones en TikTok).
+2. **Un enlace con código en cada vídeo**: cierre «Enlace en la bio: /madre» (o /tribunal, /entrevista, /foco, /examen) en lugar de solo «Te leo en comentarios».
+3. **Una sola pieza a las 20:30 en vídeo «Cayó en el examen»** (800–890 visualizaciones en TikTok; franja de las altas del 15 y 17/12).
+
+Dejar de hacer: duplicar todo en Facebook (0 interacciones, pendiente del sí de Dayron); publicaciones sin texto o repetidas el mismo día (máx. 3 por canal y día); medir por visualizaciones.
