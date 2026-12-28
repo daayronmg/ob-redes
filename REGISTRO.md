@@ -78,3 +78,5 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-27 13:00 | IG, FB, TikTok | imagen diaria 2025-042 | 6b2f7c53cf6ace885c0d2256, 6b2f7c586ef0258e65083af2, 6b2f7c5d44b17070090a2742 | 13:00 (programada el 26/12)
 2026-12-28 13:00 | IG, FB, TikTok | imagen diaria 2021-057 | 6b30cdd1e21fd9c74b05fc85, 6b30cdd547a2b815b20055e5, 6b30cdd907340022c90d42d3 | 13:00 (programada el 27/12)
 2027-01-01 11:00 | IG (Reel), FB (Reel), TikTok | vídeo «El uno de enero» | 6b317619786ac7fdfb097da2, 6b31762000487400fb008b9b, 6b317626f987cff0e70e7402 | aprobado por Dayron el 27/12
+2026-12-29 13:00 | IG, FB, TikTok | imagen diaria 2026-001 | 6b321f6713deb75e2a051b58, 6b321f6a9806b53661019e45, 6b321f6e2264d4600e0dd0c7 | 13:00 (programada el 28/12)
+2026-12-28 | todos | aviso | Sin vídeos aprobados en cola
