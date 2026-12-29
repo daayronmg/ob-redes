@@ -83,3 +83,4 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-28 20:00 | IG (Reel), FB (Reel), TikTok | entrevista «El compañero» (voz nueva) | 6b32aec9feceeddccd035674, 6b32aed0bb570b1d1e04b9ee, 6b32aed69c6a6232730ccce5 | aprobado por Dayron el 28/12
 2026-12-29 17:30 | IG (Reel), FB (Reel), TikTok | entrevista «El ex» | 6b32aee0db2a8b955e0183a5, 6b32aee73259e8d4fe083b82, 6b32aeedcf0d8296d404cdc5 | aprobado por Dayron el 28/12
 2026-12-30 17:30 | IG (Reel), FB (Reel), TikTok | entrevista «El bocadillo» | 6b32aef41bd9bfff860a0a58, 6b32aefa47152e85040ac5e7, 6b32af004cda58b83005c2bb | aprobado por Dayron el 28/12
+2026-12-30 13:00 | IG, FB, TikTok | imagen diaria 2025-034 | 6b3370ebfecf5e8728088ed6, 6b3370f076e02bcee9016c75, 6b3370f6bdaad993ee0ce588 | 13:00 (programada el 29/12)
