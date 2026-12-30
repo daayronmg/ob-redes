@@ -87,3 +87,5 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-29 14:27 | IG (Reel), FB (Reel), TikTok | avance 20 s «Edición Repaso, 1 de enero» | 6b33b52338c57fa5290a19ab, 6b33b53e9d3699aaca0de7c6, 6b33b5593cfa12c9250eb6bb | publicado al momento, aprobado por Dayron el 29/12
 2027-01-01 20:30 | IG (Reel), FB (Reel), TikTok | anuncio 60 s «Edición Repaso» | 6b33b5757709018f660074d7, 6b33b57df58412aeea0d0a97, 6b33b582419a10024309f8f2 | programado, aprobado por Dayron el 29/12 (necesita /libro-repaso publicada ese día a las 9:00)
 2026-12-29 16:30 | TikTok | cartel «Elige tu opción» A, B o C (libros) | 6b33d204841cda17580c85d2 | publicado al momento por orden de Dayron; en IG lo sube él
+2026-12-31 13:00 | IG, FB, TikTok | imagen diaria 2021-095 | 6b34c26bda091fb0b10959f6, 6b34c270d1e06217ce02cf2a, 6b34c27689edfc9e1702cfe3 | 13:00 (programada el 30/12)
+2026-12-30 | todos | aviso | Sin vídeos aprobados en cola
