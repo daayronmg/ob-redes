@@ -89,3 +89,4 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-29 16:30 | TikTok | cartel «Elige tu opción» A, B o C (libros) | 6b33d204841cda17580c85d2 | publicado al momento por orden de Dayron; en IG lo sube él
 2026-12-31 13:00 | IG, FB, TikTok | imagen diaria 2021-095 | 6b34c26bda091fb0b10959f6, 6b34c270d1e06217ce02cf2a, 6b34c27689edfc9e1702cfe3 | 13:00 (programada el 30/12)
 2026-12-30 | todos | aviso | Sin vídeos aprobados en cola
+2026-12-30 20:30 | IG (Reel), FB (Reel), TikTok | vídeo 36 s «Imagínate un libro» (Edición Repaso) | 6b350c8b8ca9426b110c70bc, 6b350c9388a5a93456070f38, 6b350c9aad89129b3d0fc948 | programado, aprobado por Dayron el 30/12
