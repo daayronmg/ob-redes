@@ -90,3 +90,5 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-31 13:00 | IG, FB, TikTok | imagen diaria 2021-095 | 6b34c26bda091fb0b10959f6, 6b34c270d1e06217ce02cf2a, 6b34c27689edfc9e1702cfe3 | 13:00 (programada el 30/12)
 2026-12-30 | todos | aviso | Sin vídeos aprobados en cola
 2026-12-30 20:30 | IG (Reel), FB (Reel), TikTok | vídeo 36 s «Imagínate un libro» (Edición Repaso) | 6b350c8b8ca9426b110c70bc, 6b350c9388a5a93456070f38, 6b350c9aad89129b3d0fc948 | programado, aprobado por Dayron el 30/12
+2026-12-30 20:30 | IG (Reel), FB (Reel), TikTok | «Imagínate un libro» v2, con la portada nueva | 6b354cf831d1f223d0052e59, 6b354d04c8cf9f8a1a0a5df9, 6b354d0a157ae4d3880e8687 | programado; SUSTITUYE a los tres anteriores de esa hora, que están en borradores (orden de Dayron, 30/12)
+2027-01-01 20:30 | IG (Reel), FB (Reel), TikTok | anuncio 60 s «Edición Repaso» v2, portada nueva y 216 páginas | 6b354f0fa13b2a52030b93ec, 6b354f188f36ea4a1a0320c5, 6b354f204733ecb52306b19d | programado; SUSTITUYE a los tres del 29/12, que están en borradores (orden de Dayron, 30/12). La tarjeta «Los 2 primeros 29,99 €» se deja porque él lo pidió
