@@ -95,3 +95,4 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2026-12-30 20:17 | IG, FB, TikTok | cartel «Tema 1 gratis» con la estética de la portada (IG y FB 4:5, TikTok 9:16) | 6b3558c4aefacf4c440015d4, 6b3558d393302aa5ea04817f, 6b3558ddb06b71d4c40228fb | publicado al momento por orden de Dayron
 2026-12-30 20:39 | IG (historia), FB (historia) | «Envío gratis hasta las 22:00» (Edición Repaso) | 6b355dbfe7100157e80d74cf, 6b355dcbe0a7947921082d98 | publicado al momento por orden de Dayron; caduca a las 22:00 del 30/12 (en la web también)
 2027-01-01 13:00 | IG, FB, TikTok | imagen diaria 2026-067 | 6b3613f1ffedb79a8f05d284, 6b3613f6afbe7fbe81048ffb, 6b3613fbb669a23e8a099905 | 13:00 (programada el 31/12)
+2026-12-31 10:20 | IG, FB, TikTok | cartel «Tu nombre en la portada» (IG y FB 4:5, TikTok 9:16) | 6b361e1aca73feeeab0065a2, 6b361e2a84176605df0a4068, 6b361e3310d408a26a0023dc | publicado al momento por orden de Dayron; pide el nombre en comentarios
