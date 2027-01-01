@@ -97,3 +97,4 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2027-01-01 13:00 | IG, FB, TikTok | imagen diaria 2026-067 | 6b3613f1ffedb79a8f05d284, 6b3613f6afbe7fbe81048ffb, 6b3613fbb669a23e8a099905 | 13:00 (programada el 31/12)
 2026-12-31 10:20 | IG, FB, TikTok | cartel «Tu nombre en la portada» (IG y FB 4:5, TikTok 9:16) | 6b361e1aca73feeeab0065a2, 6b361e2a84176605df0a4068, 6b361e3310d408a26a0023dc | publicado al momento por orden de Dayron; pide el nombre en comentarios
 2027-01-01 17:30 | IG (Reel), FB (Reel), TikTok | vídeo 51 s «Psicotécnicos» (libro, cubos como el examen) | 6b3685c4586200136901c678, 6b3685e19aa957c4d90317b9, 6b3685cf61a9de0971084ac9 | programado por orden de Dayron el 31/12
+2027-01-02 13:00 | IG, FB, TikTok | imagen diaria 2025-082 | 6b376565e36e23a0b808f4bd, 6b376569361ba70007025a2b, 6b37656ebaa7fcf30606724f | 13:00 (programada el 01/01)
