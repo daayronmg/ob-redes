@@ -101,3 +101,4 @@ Dejar de hacer: Black Friday/precios y cola con «Página no oficial»; ¿APTO O
 2027-01-01 19:35 | IG, FB (4:5), TikTok (9:16) | cartel «Trabajarás en Nochevieja mientras los tuyos cenan. Y aun así lo quieres.» | Metricool 498136749 (IG+FB), 498136772 (TikTok) | por orden de Dayron; por Metricool porque Buffer rechazaba el formato
 2027-01-01 19:53 | IG, FB (4:5), TikTok (9:16) | cartel del libro de Psicotécnicos (39,99 €, 50 ejemplares) | Metricool | por orden de Dayron
 2027-01-01 19:58 | IG, FB (4:5), TikTok (9:16) | cartel del pack Repaso + Psicotécnicos, 80 € | Metricool | por orden de Dayron
+2027-01-03 13:00 | IG, FB, TikTok | imagen diaria 2021-096 | 6b38b6d8c262c51f8d0b3733, 6b38b6dd8d4d0481580e16f8, 6b38b6e141f83484860ea713 | 13:00 (programada el 02/01)
